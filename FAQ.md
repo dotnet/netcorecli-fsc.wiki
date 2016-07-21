@@ -43,6 +43,7 @@ It's not RTM yet, if you see a bug, open an issue in:
 - For F# compiler errors, crash - https://github.com/Microsoft/visualfsharp 
 - For .NET SDK (the cli) errors - https://github.com/dotnet/netcorecli-fsc/
 - For .NET SDK if the same bug happens with similar C# code - https://github.com/dotnet/cli
+- Not sure? - https://github.com/dotnet/netcorecli-fsc/
 
 ## Is .NET Core in Preview? RC?
 
