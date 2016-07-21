@@ -6,6 +6,7 @@ If something works with C#, it should work exactly the same for F#.
 
 - This is a FAQ, where are the real docs?
 - .NET Core works with F#? Now? Without going crazy?
+    - Where to report bugs?
 - Preview? RC?
 - How can i install it?
 - I maintain an F# library published as nupkg and i want to support .NET Core
@@ -34,6 +35,8 @@ They're also open source, send a PR :smile:
 Yes, even during the beta, it was already OK [with workarounds](https://github.com/enricosada/fsharp-dotnet-cli-samples/wiki/Changelog#v1.0.0-beta-002071)
 
 Now, with `preview1`, .NET Core and F# work OOTB. For example, see [a suave sample app](https://github.com/SuaveIO/Suave-CoreCLR-sample), working cross platform (win/ubuntu/osx/docker).
+
+### Where to report bugs?
 
 It's not RTM yet, if you see a bug, open an issue in:
 
