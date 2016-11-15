@@ -1,12 +1,9 @@
-[[Home]]
-
-[[FAQ]]
-
-Current Version:
-- [[.NET-Core-SDK-preview2]]
-
-Next Version (WIP):
-- [[.NET-Core-SDK-preview3]]
-
-Previous Versions:
-- [[.NET-Core-SDK-preview1]]
+- [[Home]]
+- [[FAQ]]
+- Current Version:
+  - [[.NET-Core-SDK-preview2]]
+- Next Version (WIP):
+  - [[.NET-Core-SDK-preview3]]
+- Previous Versions:
+  - [[.NET-Core-SDK-preview1]]
+  - [[Older like beta|https://github.com/enricosada/fsharp-dotnet-cli-samples/wiki/Changelog#100-beta-002071-support-netstandard-xplat]]
