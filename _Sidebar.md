@@ -1,6 +1,6 @@
 - [[Home]]
 - [[FAQ]]
-- Current Version:
+- Current Stable Version:
   - [[.NET-Core-SDK-preview2]]
 - Next Version (WIP):
   - [[.NET-Core-SDK-preview3]]
