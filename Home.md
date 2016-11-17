@@ -13,3 +13,10 @@ Current working (stable) version:
 For notes/more info, see [[.NET Core SDK preview2 page|.NET-Core-SDK-preview2]]
 
 Supported OS: same as .NET Core SDK (win/osx/ubuntu/docker/etc), see [download page](https://www.microsoft.com/net/download#core)
+
+
+### .NET Core SDK preview3 (msbuild based)
+
+If you are searching for `preview3` info (msbuild/fsproj/VS 2017 RC) the work is in progress.
+
+See more info about version/dev/known issues see [[.NET Core SDK preview3|.NET-Core-SDK-preview3]]
