@@ -4,7 +4,7 @@ It's invoked like `dotnet migrate` in the project directory
 
 The `dotnet-migrate` doesnt support F# **yet**.
 
-It's just not implemented yet, see issue TODO. It's `up-for-grab` (nice for new contributors) if someone want to fix that.
+It's just not implemented yet, see [dotnet/netcorecli-fsc#38](https://github.com/dotnet/netcorecli-fsc/issues/38). It's `up-for-grab` (nice for new contributors) if someone want to fix that.
 
 As workaround:
 
