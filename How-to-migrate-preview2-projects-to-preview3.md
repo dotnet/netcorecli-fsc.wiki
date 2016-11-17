@@ -16,6 +16,7 @@ As workaround:
 3. Rename the created `{yourproject}.csproj` in `{yourproject}.fsproj`
 4. Normalize C# `.csproj` as F# `.fsproj` (see [diff](https://github.com/enricosada/preview3-fsharp-dotnet-migrate/commit/6ecd7930c5e77d64a14ac30f1d8f96729dbfc66d?diff=unified))
     - Add `FSharp.NET.Sdk` package (the F# msbuild integration)
+
         ```xml
         <ItemGroup>
             <PackageReference Include="FSharp.NET.Sdk">
@@ -25,14 +26,17 @@ As workaround:
         </ItemGroup>
         ``` 
     - Remove the wildcard include of `.cs` files
+
         ```xml
         <Compile Include="**\*.cs" Exclude="bin\**;obj\**;**\*.xproj;packages\**" />
         ```
     - Replace 
+
         ```xml
         <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
         ```
         with
+
         ```xml
         <Import Project="$(MSBuildToolsPath)\Microsoft.Common.targets" />
         ```
