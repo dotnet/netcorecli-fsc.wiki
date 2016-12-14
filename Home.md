@@ -8,7 +8,7 @@ Current working (stable) version:
 
 |               | Version                    | dotnet --version        |
 |---------------|----------------------------|-------------------------|
-| .NET Core SDK | [preview2](http://dot.net) | `1.0.0-preview2-003131` |
+| .NET Core SDK | [preview2](http://dot.net) | `1.0.0-preview2-003156` |
 
 For notes/more info, see [[.NET Core SDK preview2 page|.NET-Core-SDK-preview2]]
 
