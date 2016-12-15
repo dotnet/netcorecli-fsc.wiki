@@ -4,19 +4,13 @@ The .NET Core SDK it's language agnostic, so all tutorials should work with F# t
 
 There is also an useful [Getting started with F# tutorial](https://docs.microsoft.com/en-us/dotnet/articles/fsharp/tutorials/getting-started/getting-started-command-line)
 
-Current working (stable) version:
+Current working (stable) versions:
 
-|               | Version                    | dotnet --version        |
-|---------------|----------------------------|-------------------------|
-| .NET Core SDK | [preview2](http://dot.net) | `1.0.0-preview2-003156` |
+|               | Version                    | dotnet --version        | Notes                            |
+|---------------|----------------------------|-------------------------|----------------------------------|
+| .NET Core SDK | [preview2](http://dot.net) | `1.0.0-preview2-003156` | .NET Core 1.0, LTS, project.json |
+| .NET Core SDK | [preview4](http://dot.net) | `1.0.0-preview4-004233` | msbuild based                    |
 
 For notes/more info, see [[.NET Core SDK preview2 page|.NET-Core-SDK-preview2]]
 
 Supported OS: same as .NET Core SDK (win/osx/ubuntu/docker/etc), see [download page](https://www.microsoft.com/net/download#core)
-
-
-### .NET Core SDK preview3 (msbuild based)
-
-If you are searching for `preview3` info (msbuild/fsproj/VS 2017 RC) the work is in progress.
-
-See more info about version/dev/known issues see [[.NET Core SDK preview3|.NET-Core-SDK-preview3]]
