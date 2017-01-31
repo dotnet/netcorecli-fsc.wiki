@@ -36,6 +36,7 @@ They're also open source, send a PR :smile:
 Yes, even during the beta, it was already OK [with workarounds](https://github.com/enricosada/fsharp-dotnet-cli-samples/wiki/Changelog#v1.0.0-beta-002071)
 
 With `preview2`, .NET Core and F# work OOTB. For example, see [a suave sample app](https://github.com/SuaveIO/Suave-CoreCLR-sample), working cross platform (win/ubuntu/osx/docker).
+Or use `rc3` for msbuild based.
 
 ### Where to report bugs?
 
