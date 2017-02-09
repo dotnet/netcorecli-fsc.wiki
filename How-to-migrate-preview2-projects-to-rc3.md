@@ -1,4 +1,4 @@
-The `dotnet-migrate` is the sdk tool to convert `preview2` projects (`project.json`/`xproj`) to `rc3` (msbuild based)
+The `dotnet-migrate` is the sdk tool to convert `preview2` projects (`project.json`/`xproj`) to `rc3` (fsproj, msbuild based)
 
 It's invoked like `dotnet migrate` in the project directory
 
