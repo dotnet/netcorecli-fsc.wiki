@@ -29,7 +29,7 @@ As workaround:
             <PackageReference Include="FSharp.NET.Sdk" Version="1.0.0-beta-*" PrivateAssets="All" />
         </ItemGroup>
         ``` 
-    - Set property `EnableDefaultCompileItems` to `false
+    - Set property `EnableDefaultCompileItems` to `false`
 
         ```xml
         <PropertyGroup>
