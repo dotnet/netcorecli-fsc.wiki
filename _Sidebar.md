@@ -1,5 +1,7 @@
 - [[Home]]
+- [[Status]]
 - [[FAQ]]
+- [[Info-for-library-maintainers]]
 - Current Stable Version:
   - [[.NET-Core-SDK-rc3]]
   - [[.NET-Core-SDK-preview2]]
