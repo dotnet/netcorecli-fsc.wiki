@@ -9,8 +9,7 @@ See specific page sdk version page for more info.
 # IDEs support
 
 **NOTE** It's about the new msbuild 15 based project system ( the fsproj ).
-
-It's not specific only to .NET Core, because the .NET Core Sdk can be used also to target .NET Framework
+         It's not specific only to .NET Core, because the .NET Core Sdk can be used also to target .NET Framework
 
 The following table is about using latest stable release of tools (no dev feed, but may require uptodate extension):
 
