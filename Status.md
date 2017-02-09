@@ -21,7 +21,7 @@ Follow `Detailed Info` link for more info about usage with new fsprj, .NET Core 
 | [Emacs with F# Emacs mode][fs-emacs-mode]  |               |                |              |       |     |       |
 | [vim with F# bindings for vim][fs-vim]     |               |                |              |       |     |       |
 | Xamarin Studio                             |               |                |              |       |     |       |
-| Visual Studio                              |               | No             | No           | No    | No  | No    |
+| Visual Studio                              | [link][vs]    | No             | No           | No    | No  | No    |
 
 For `Yes(*)` see `Detailed Info` link for workaround, bugs.
 
@@ -30,6 +30,7 @@ The `No` mean not implemented yet, but see project repository if you want to con
 [ionide]: http://ionide.io/
 [fs-emacs-mode]: https://github.com/fsharp/emacs-fsharp-mode
 [fs-vim]: https://github.com/fsharp/vim-fsharp
+[vs]: https://github.com/Microsoft/visualfsharp/issues/2400
 
 # F\# compiler features for .NET Core
 
