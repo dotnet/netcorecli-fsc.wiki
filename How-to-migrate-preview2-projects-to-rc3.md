@@ -18,6 +18,7 @@ As workaround:
 3. Rename the created `{yourproject}.csproj` in `{yourproject}.fsproj`
 4. Normalize C# `.csproj` as F# `.fsproj` (see [diff](https://github.com/enricosada/preview3-fsharp-dotnet-migrate/commit/6ecd7930c5e77d64a14ac30f1d8f96729dbfc66d?diff=unified))
     - Fix Sdk Attribute, adding prefix `FSharp.NET.Sdk;` like
+
         ```xml
         <Project Sdk="FSharp.NET.Sdk;Microsoft.NET.Sdk">
         ```
