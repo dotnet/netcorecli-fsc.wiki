@@ -1,0 +1,79 @@
+# ROADMAP
+
+Short term:
+
+1. sdk package
+2. use fsharp.core package
+3. use FscTask instead of dotnet-compile-fsc. fsc as netcoreapp
+
+## ITERATION 1 - sdk package
+
+Cleanup current integration with sdk, asked by dotnet/cli team.
+Check that VS bundle that sdk too, not only .NET COre Sdk. Otherwise VS cannot open new fsproj at all
+
+### replace FSharp.Sdk
+
+Why? dotnet/cli team asked for it
+
+**NOTE**: breaking change for fsproj
+          HOW-TO-UPGRADE: rename `FSharp.NET.Sdk` -> `FSharp.Sdk` in Sdk attribute
+
+- [x] new `Fsharp.Sdk` package
+- [ ] update dotnet/cli build
+- [ ] update templates in dotnet/templating
+- [ ] update pinned version of templates in dotnet/cli
+- [ ] add release note for MS blog: breaking change
+
+### Artifacts
+
+- [x] new `FSharp.Sdk` package
+- [ ] wiki docs for next rc
+- [ ] updated templates
+
+
+
+
+## ITERATION 2 - use FSharp.Core
+
+### replace MS.FSharp.Core.netcore with FSharp.Core
+
+Why? madness otherwise.
+
+- [ ] todo add signed assemblies net40/netstandard in fsharp/fsharp
+- [ ] package `FSharp.Core` 4.1.0-rc1
+- [ ] lower netstandard version 1.6 requirement (or do that in fsharp.core rc2)
+- [ ] updated templates
+- [ ] add release note for MS blog: use `FSharp.Core` nupkg for netcore, the old is deprecated
+
+### Artifacts
+
+- [ ] release `FSharp.Core` 4.1.0-rc1
+- [ ] updated templates
+
+
+
+
+## ITERATION 3 - use msbuild task for build
+
+### new FscTask based fsproj
+
+Why? remove `dotnet-compile-fsc` (has cons), use normal `FscTask`
+package fsc as framework depended app in `FSharp.Compiler.Tools`
+
+**NOTE**: No more `dotnet-compile-fsc.rsp` (used by IDEs to initialize FCS). 
+          Need short and long term replacement.
+          short term -> write dotnet-compile-fsc anyway
+
+- [ ] add signed asseblies of fsc net40/netcore in fsharp/fsharp
+- [ ] .props file and good package layout
+- [ ] package `FSharp.Compiler.Tools` 4.1.0-rc1
+- [ ] rework https://github.com/dotnet/netcorecli-fsc/pull/61 using `FSharp.Compiler.Tools`
+- [ ] release as `FSharp.NET.Sdk` 1.0.0 package
+- [ ] updated templates
+
+
+### Artifacts
+
+- [ ] release `FSharp.Compiler.Tools` 4.1.0-rc1
+- [ ] release `FSharp.NET.Sdk` 1.0.0 package
+- [ ] updated templates (remove dotnet-compile-fsc)
