@@ -38,7 +38,7 @@ Why? dotnet/cli team asked for it
 Why? madness otherwise.
 
 - [ ] todo add signed assemblies net40/netstandard in fsharp/fsharp [ref fsharp/fsharp#659](https://github.com/fsharp/fsharp/issues/659)
-- [ ] package `FSharp.Core` 4.1.0-rc1 [ref fsharp/fsharp#566](https://github.com/fsharp/fsharp/issues/566)
+- [ ] package `FSharp.Core` 4.1.0-rc1 [ref fsharp/fsharp#664](https://github.com/fsharp/fsharp/issues/664)
 - [ ] lower netstandard version 1.6 requirement (or do that in fsharp.core rc2)
 - [ ] updated templates
 - [ ] add release note for MS blog: use `FSharp.Core` nupkg for netcore, the old is deprecated
@@ -62,9 +62,9 @@ package fsc as framework depended app in `FSharp.Compiler.Tools`
           Need short and long term replacement.
           short term -> write dotnet-compile-fsc anyway
 
-- [ ] add signed asseblies of fsc net40/netcore in fsharp/fsharp
-- [ ] .props file and good package layout
-- [ ] package `FSharp.Compiler.Tools` 4.1.0-rc1
+- [ ] add signed asseblies of fsc net40/netcore in fsharp/fsharp [fsharp/fsharp#663](https://github.com/fsharp/fsharp/issues/663)
+- [ ] .props file and good package layout [fsharp/fsharp#663](https://github.com/fsharp/fsharp/issues/663)
+- [ ] package `FSharp.Compiler.Tools` 4.1.0-rc1 [fsharp/fsharp#664](https://github.com/fsharp/fsharp/issues/664)
 - [ ] rework https://github.com/dotnet/netcorecli-fsc/pull/61 using `FSharp.Compiler.Tools`
 - [ ] release as `FSharp.NET.Sdk` 1.0.0 package
 - [ ] updated templates
