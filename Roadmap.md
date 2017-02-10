@@ -38,7 +38,7 @@ Why? dotnet/cli team asked for it
 Why? madness otherwise.
 
 - [ ] todo add signed assemblies net40/netstandard in fsharp/fsharp [ref fsharp/fsharp#659](https://github.com/fsharp/fsharp/issues/659)
-- [ ] package `FSharp.Core` 4.1.0-rc1 [ref fsharp/fsharp#659](https://github.com/fsharp/fsharp/issues/659)
+- [ ] package `FSharp.Core` 4.1.0-rc1 [ref fsharp/fsharp#566](https://github.com/fsharp/fsharp/issues/566)
 - [ ] lower netstandard version 1.6 requirement (or do that in fsharp.core rc2)
 - [ ] updated templates
 - [ ] add release note for MS blog: use `FSharp.Core` nupkg for netcore, the old is deprecated
