@@ -1,5 +1,3 @@
-# ROADMAP
-
 Short term:
 
 1. sdk package
