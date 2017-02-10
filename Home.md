@@ -8,7 +8,7 @@ Current working (stable) versions:
 
 |               | Version                    | dotnet --version        | Notes                            |
 |---------------|----------------------------|-------------------------|----------------------------------|
-| .NET Core SDK | [rc4](https://www.microsoft.com/net/download/core), the Visual Studio 2017 Tools RC links or Archive      | `1.0.0-rc4-004771`      | .NET Core 1.0/1.1, msbuild based |
+| .NET Core SDK | [rc4](https://www.microsoft.com/net/download/core)      | `1.0.0-rc4-004771`      | .NET Core 1.0/1.1, msbuild based |
 | .NET Core SDK | [preview2](https://www.microsoft.com/net/download/core#LTS) | `1.0.0-preview2-003156` | .NET Core 1.0, LTS, project.json |
 
 For notes/more info:
