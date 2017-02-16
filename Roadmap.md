@@ -1,10 +1,12 @@
 Short term:
 
-1. sdk package
+1. ~~sdk package~~
 2. use fsharp.core package
 3. use FscTask instead of dotnet-compile-fsc. fsc as netcoreapp
 
 ## ITERATION 1 - sdk package
+
+**NOTE: skipped, because not mandatory, so less diff to merge**
 
 Cleanup current integration with sdk, asked by dotnet/cli team.
 Check that VS bundle that sdk too, not only .NET COre Sdk. Otherwise VS cannot open new fsproj at all
@@ -37,16 +39,16 @@ Why? dotnet/cli team asked for it
 
 Why? madness otherwise.
 
-- [ ] todo add signed assemblies net40/netstandard in fsharp/fsharp [ref fsharp/fsharp#659](https://github.com/fsharp/fsharp/issues/659)
-- [ ] package `FSharp.Core` 4.1.0-rc1 [ref fsharp/fsharp#664](https://github.com/fsharp/fsharp/issues/664)
+- [x] todo add signed assemblies net40/netstandard in fsharp/fsharp [ref fsharp/fsharp#659](https://github.com/fsharp/fsharp/issues/659)
+- [X] package `FSharp.Core` 4.1.0 [ref fsharp/fsharp#664](https://github.com/fsharp/fsharp/issues/664)
 - [ ] lower netstandard version 1.6 requirement (or do that in fsharp.core rc2)
-- [ ] updated templates
+- [x] updated templates
 - [ ] add release note for MS blog: use `FSharp.Core` nupkg for netcore, the old is deprecated
 
 ### Artifacts
 
-- [ ] release `FSharp.Core` 4.1.0-rc1
-- [ ] updated templates
+- [x] release `FSharp.Core` 4.1.0
+- [x] updated templates
 
 
 
@@ -62,16 +64,16 @@ package fsc as framework depended app in `FSharp.Compiler.Tools`
           Need short and long term replacement.
           short term -> write dotnet-compile-fsc anyway
 
-- [ ] add signed asseblies of fsc net40/netcore in fsharp/fsharp [fsharp/fsharp#663](https://github.com/fsharp/fsharp/issues/663)
-- [ ] .props file and good package layout [fsharp/fsharp#663](https://github.com/fsharp/fsharp/issues/663)
-- [ ] package `FSharp.Compiler.Tools` 4.1.0-rc1 [fsharp/fsharp#664](https://github.com/fsharp/fsharp/issues/664)
-- [ ] rework https://github.com/dotnet/netcorecli-fsc/pull/61 using `FSharp.Compiler.Tools`
-- [ ] release as `FSharp.NET.Sdk` 1.0.0 package
-- [ ] updated templates
+- [x] add signed asseblies of fsc net40/netcore in fsharp/fsharp [fsharp/fsharp#663](https://github.com/fsharp/fsharp/issues/663)
+- [x] .props file and good package layout [fsharp/fsharp#663](https://github.com/fsharp/fsharp/issues/663)
+- [x] package `FSharp.Compiler.Tools` 4.1.0-rc1 [fsharp/fsharp#664](https://github.com/fsharp/fsharp/issues/664)
+- [x] rework https://github.com/dotnet/netcorecli-fsc/pull/61 using `FSharp.Compiler.Tools`
+- [x] release as `FSharp.NET.Sdk` 1.0.0 package
+- [x] updated templates
 
 
 ### Artifacts
 
-- [ ] release `FSharp.Compiler.Tools` 4.1.0-rc1
-- [ ] release `FSharp.NET.Sdk` 1.0.0 package
-- [ ] updated templates (remove dotnet-compile-fsc)
+- [x] release `FSharp.Compiler.Tools` 4.1.0
+- [x] release `FSharp.NET.Sdk` 1.0.0 package
+- [x] updated templates (remove dotnet-compile-fsc)
