@@ -2,6 +2,8 @@
 
 The .NET Core SDK it's language agnostic, so all tutorials should work with F# too.
 
+**WIKI is open to edit for everyone, feel free to update it**
+
 There is also an useful [Getting started with F# tutorial](https://docs.microsoft.com/en-us/dotnet/articles/fsharp/tutorials/getting-started/getting-started-command-line)
 
 Current working (stable) versions:
