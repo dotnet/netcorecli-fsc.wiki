@@ -1,7 +1,7 @@
 
 These info are always about latest msbuild based .NET Core Sdk.
 
-Atm is: [[.NET-Core-SDK-rc3]] , follow link to that page for more info.
+Atm is: [[.NET-Core-SDK-rc4]] , follow link to that page for more info.
 
 If your project is using a previous, msbuild based, sdk it's safe to upgrade.
 See specific page sdk version page for more info.
