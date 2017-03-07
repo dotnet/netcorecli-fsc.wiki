@@ -3,22 +3,22 @@
 
 repo for issues: https://github.com/dotnet/cli
 
-ref @livarcocc @piotrpMSFT
+ref [@livarcocc](https://github.com/livarcocc) [@piotrpMSFT](https://github.com/piotrpMSFT)
 
 ## .NET Sdk
 
 repo for issues: https://github.com/dotnet/sdk
 
-ref @dsplaisted @eerhardt
+ref [@dsplaisted](https://github.com/dsplaisted) [@eerhardt](https://github.com/eerhardt)
 
 ## .NET templating
 
 repo for issues: https://github.com/dotnet/templating
 
-ref @mlorbetske
+ref [@mlorbetske](https://github.com/mlorbetske)
 
 ## Debugger team
 
 repo for issues: https://github.com/OmniSharp/omnisharp-vscode
 
-ref @gregg-miskelly 
+ref [@gregg-miskelly](https://github.com/gregg-miskelly)
