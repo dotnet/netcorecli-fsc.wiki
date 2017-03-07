@@ -3,7 +3,7 @@
 
 repo for issues: https://github.com/dotnet/cli
 
-ref [@livarcocc](https://github.com/livarcocc) [@piotrpMSFT](https://github.com/piotrpMSFT)
+ref [@livarcocc](https://github.com/livarcocc) [@piotrpMSFT](https://github.com/piotrpMSFT) [@blackdwarf](https://github.com/blackdwarf)
 
 ## .NET Sdk
 
