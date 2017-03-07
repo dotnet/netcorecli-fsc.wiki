@@ -3,12 +3,13 @@
 - [[FAQ]]
 - [[Info-for-library-maintainers]]
 - Current Stable Version:
+  - [[.NET-Core-SDK-1.0.1]]
+- Next Version (WIP):
+  - [[.NET-Core-SDK-2.x]]
+- Previous Versions:
   - [[.NET-Core-SDK-rc4]]
   - [[.NET-Core-SDK-preview2]]
   - [[.NET-Core-SDK-preview2.1]]
-- Next Version (WIP):
-  - [[.NET-Core-SDK-rc5]]
-- Previous Versions:
   - [[.NET-Core-SDK-rc3]]
   - [[.NET-Core-SDK-preview4]]
   - [[.NET-Core-SDK-preview3]]
