@@ -28,3 +28,9 @@ ref [@gregg-miskelly](https://github.com/gregg-miskelly)
 repo for issues: https://github.com/mono/monodevelop
 
 ref [@nosami](https://github.com/nosami) [@mrward](https://github.com/mrward)
+
+## CI and dotnet-bot
+
+repo for issues: https://github.com/dotnet/dotnet-ci
+
+ref [@mmitche](https://github.com/mmitche)
