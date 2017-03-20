@@ -37,4 +37,4 @@ The `No` mean not implemented yet, but see project repository if you want to con
 | Feature        | Status                          | More info |
 |----------------|---------------------------------|-----------|
 | PortablePdb    | Unknow                          |           |
-| Type Providers | No, not until .NET Standard 2.0 | [Microsoft/visualfsharp#1496] (https://github.com/Microsoft/visualfsharp/issues/1496) |
+| Type Providers | No, not until .NET Standard 2.0 | [Microsoft/visualfsharp#1496](https://github.com/Microsoft/visualfsharp/issues/1496) |
