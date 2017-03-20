@@ -1,7 +1,7 @@
 
 These info are always about latest msbuild based .NET Core Sdk.
 
-Atm is: [[.NET-Core-SDK-rc4]] , follow link to that page for more info.
+Atm is: [[.NET-Core-SDK-1.0.1]] , follow link to that page for more info.
 
 If your project is using a previous, msbuild based, sdk it's safe to upgrade.
 See specific page sdk version page for more info.
@@ -17,7 +17,7 @@ Follow `Detailed Info` link for more info about usage with new fsprj, .NET Core 
 
 | Name                                       | Detailed Info | Project System | Intellisense | Build | Run | Debug |
 |--------------------------------------------|---------------|----------------|--------------|-------|-----|-------|
-| [VS Code with Ionide][ionide]              |               | Yes            | Yes(*)       | Yes   | Yes | No    |
+| [VS Code with Ionide][ionide]              |               | Yes            | Yes          | Yes   | Yes | No Yes  |
 | [Emacs with F# Emacs mode][fs-emacs-mode]  |               |                |              |       |     |       |
 | [vim with F# bindings for vim][fs-vim]     |               |                |              |       |     |       |
 | Xamarin Studio                             |               |                |              |       |     |       |
