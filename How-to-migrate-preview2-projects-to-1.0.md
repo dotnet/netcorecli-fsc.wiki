@@ -14,8 +14,8 @@ As workaround:
 2. If multiple projects, repeat 1. for all project referenced (migrate will convert all referenced projects)
 3. `dotnet migrate` it! 
     - Same bugs/limitations of C#, so report these to [https://github.com/dotnet/cli/issues](https://github.com/dotnet/cli/issues)
-3. Rename the created `{yourproject}.csproj` in `{yourproject}.fsproj`
-4. Normalize C# `.csproj` as F# `.fsproj`
+4. Rename the created `{yourproject}.csproj` in `{yourproject}.fsproj`
+5. Normalize C# `.csproj` as F# `.fsproj`
     - Fix Sdk Attribute, adding prefix `FSharp.NET.Sdk;` like
 
         ```xml
@@ -31,8 +31,31 @@ As workaround:
             <PackageReference Include="FSharp.Core" Version="4.1.*" />
         </ItemGroup>
         ``` 
-
-5. If multiple projects, fix `<ProjectReference` path from `.csproj` to `.fsproj`
+6. Add all the source files to be built to the `.fsproj`.  
+    For example if you had the following in the `project.json`.
+    ```
+    {
+      "buildOptions": {
+        ...
+        "compile": {
+          "includeFiles": [
+            "Model.fs",
+            "Service.fs"
+        }
+      }
+      ...
+    }
+    ```
+    Then in the new `.fsproj` file you'll need to add the following.
+    ```
+      ...
+      <ItemGroup>
+        <Compile Include="Model.fs" />
+        <Compile Include="Service.fs" />
+      </ItemGroup>
+      ...
+    ```
+7. If you have multiple projects, fix `<ProjectReference` path from `.csproj` to `.fsproj`
 
 
 That's it. As usual now:
