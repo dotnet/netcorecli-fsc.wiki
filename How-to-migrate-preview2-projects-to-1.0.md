@@ -31,8 +31,10 @@ As workaround:
             <PackageReference Include="FSharp.Core" Version="4.1.*" />
         </ItemGroup>
         ``` 
-6. Add all the source files to be built to the `.fsproj`.  
+6. Add all the source files to be built to the `.fsproj`.
+
     For example if you had the following in the `project.json`.
+
     ```
     {
       "buildOptions": {
@@ -46,15 +48,16 @@ As workaround:
       ...
     }
     ```
+
     Then in the new `.fsproj` file you'll need to add the following.
-    ```
-      ...
+
+    ```xml
       <ItemGroup>
         <Compile Include="Model.fs" />
         <Compile Include="Service.fs" />
       </ItemGroup>
-      ...
     ```
+
 7. If you have multiple projects, fix `<ProjectReference` path from `.csproj` to `.fsproj`
 
 
