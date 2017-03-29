@@ -3,7 +3,7 @@
 
 repo for issues: https://github.com/dotnet/cli
 
-ref [@livarcocc](https://github.com/livarcocc) [@piotrpMSFT](https://github.com/piotrpMSFT) [@blackdwarf](https://github.com/blackdwarf)
+ref [@livarcocc](https://github.com/livarcocc)
 
 ## .NET Sdk
 
@@ -34,3 +34,16 @@ ref [@nosami](https://github.com/nosami) [@mrward](https://github.com/mrward)
 repo for issues: https://github.com/dotnet/dotnet-ci
 
 ref [@mmitche](https://github.com/mmitche)
+
+## Project system
+
+[@srivatsn](https://github.com/)
+
+## Roslyn
+
+ide: [pilchie](https://github.com/pilchie)
+analyzers: [jinujoseph](https://github.com/jinujoseph)
+
+## PDB 
+
+[@tmat](https://github.com/tmat)
