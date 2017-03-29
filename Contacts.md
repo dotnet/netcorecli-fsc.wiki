@@ -37,14 +37,14 @@ ref [@mmitche](https://github.com/mmitche)
 
 ## Project system
 
-[@srivatsn](https://github.com/)
+ref [@srivatsn](https://github.com/)
 
 ## Roslyn
 
-ide: [@pilchie](https://github.com/pilchie)
+ide: ref [@pilchie](https://github.com/pilchie)
 
-analyzers: [@jinujoseph](https://github.com/jinujoseph)
+analyzers: ref [@jinujoseph](https://github.com/jinujoseph)
 
 ## PDB 
 
-[@tmat](https://github.com/tmat)
+ref [@tmat](https://github.com/tmat)
