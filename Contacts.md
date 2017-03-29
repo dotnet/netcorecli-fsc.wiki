@@ -41,8 +41,9 @@ ref [@mmitche](https://github.com/mmitche)
 
 ## Roslyn
 
-ide: [pilchie](https://github.com/pilchie)
-analyzers: [jinujoseph](https://github.com/jinujoseph)
+ide: [@pilchie](https://github.com/pilchie)
+
+analyzers: [@jinujoseph](https://github.com/jinujoseph)
 
 ## PDB 
 
