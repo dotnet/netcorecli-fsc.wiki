@@ -17,9 +17,9 @@ Follow `Detailed Info` link for more info about usage with new fsprj, .NET Core 
 
 | Name                                       | Detailed Info | Project System | Intellisense | Build | Run | Debug |
 |--------------------------------------------|---------------|----------------|--------------|-------|-----|-------|
-| [VS Code with Ionide][ionide]              |               | Yes            | Yes          | Yes   | Yes | Yes  |
-| [Emacs with F# Emacs mode][fs-emacs-mode]  |               |                |              |       |     |       |
-| [vim with F# bindings for vim][fs-vim]     |               |                |              |       |     |       |
+| [VS Code with Ionide][ionide]              |               | Yes            | Yes          | Yes   | Yes | Yes   |
+| [Emacs with F# Emacs mode][fs-emacs-mode]  |               | Yes            | Yes          | Yes   | Yes |       |
+| [vim with F# bindings for vim][fs-vim]     |               | Yes            | Yes          | Yes   | Yes |       |
 | Xamarin Studio                             |               |                |              |       |     |       |
 | Visual Studio                              | [link][vs]    | No             | No           | No    | No  | No    |
 
