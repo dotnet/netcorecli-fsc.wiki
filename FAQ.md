@@ -24,7 +24,7 @@ If something works with C#, it should work exactly the same for F#.
 
 ## This is a FAQ, where are the real docs?
 
-The [docs](https://dotnet.github.io/docs/getting-started/index.html) are really nice to read, and explain all scenarios.
+The [docs](https://docs.microsoft.com/en-us/dotnet/articles/core/getting-started) are really nice to read, and explain all scenarios.
 
 So they are a good first read.
 
