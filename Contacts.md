@@ -42,7 +42,7 @@ ref [@srivatsn](https://github.com/)
 ## Roslyn
 
 ide: ref [@pilchie](https://github.com/pilchie)
-
+editor: ref [@joshvarty](https://github.com/joshvarty)
 analyzers: ref [@jinujoseph](https://github.com/jinujoseph)
 
 ## PDB 
