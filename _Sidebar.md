@@ -5,7 +5,8 @@
 - Current Stable Version:
   - [[.NET-Core-SDK-1.0.1]]
 - Next Version (WIP):
-  - [[.NET-Core-SDK-2.0.0-preview2-*]]
+  - [[.NET-Core-SDK-2.0.0-preview1]]
+  - [[.NET-Core-SDK-2.0.0-preview2]]
 - Previous Versions:
   - [[.NET-Core-SDK-rc4]]
   - [[.NET-Core-SDK-preview2]]
