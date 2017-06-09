@@ -2,7 +2,7 @@
 - [[Status]]
 - [[FAQ]]
 - [[Info-for-library-maintainers]]
-- Current Stable Version:
+- Current Stable (LTS) Version:
   - [[1.0.1|.NET-Core-SDK-1.0.1]]
 - Next Version (WIP):
   - [[2.0.0-preview1|.NET-Core-SDK-2.0.0-preview1]]
