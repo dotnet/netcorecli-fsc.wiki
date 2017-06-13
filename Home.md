@@ -10,7 +10,7 @@ There is also an useful [Getting started with F# tutorial](https://docs.microsof
 
 |               | Version                    | dotnet --version        | Notes                            |
 |---------------|----------------------------|-------------------------|----------------------------------|
-| .NET Core SDK | [[1.0.1|.NET-Core-SDK-1.0.1]]      | `1.0.1`      | .NET Core runtimes 1.0/1.1, msbuild based |
+| .NET Core SDK | [[1.0.4|.NET-Core-SDK-1.0]]      | `1.0.4`      | .NET Core runtimes 1.0/1.1, msbuild based |
 
 Supported OS: same as .NET Core SDK (win/osx/ubuntu/docker/etc), see [download page](https://www.microsoft.com/net/download#core)
 
