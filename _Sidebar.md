@@ -5,9 +5,10 @@
 - Current Stable (LTS) Version:
   - [[1.0.1|.NET-Core-SDK-1.0.1]]
 - Next Version (WIP):
-  - [[2.0.0-preview1|.NET-Core-SDK-2.0.0-preview1]]
   - [[2.0.0-preview2|.NET-Core-SDK-2.0.0-preview2]]
+    - [[1.0 -> 2.0|How-to-migrate-1.0-projects-to-2.0]]
 - Previous Versions:
+  - [[2.0.0-preview1|.NET-Core-SDK-2.0.0-preview1]]
   - [[1.0.0-rc4|.NET-Core-SDK-rc4]]
   - [[1.0.0-preview2|.NET-Core-SDK-preview2]]
   - [[1.0.0-preview2.1|.NET-Core-SDK-preview2.1]]
