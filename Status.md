@@ -20,7 +20,7 @@ Follow `Detailed Info` link for more info about usage with new fsprj, .NET Core 
 | [VS Code with Ionide][ionide]              |               | Yes            | Yes          | Yes   | Yes | Yes   |
 | [Emacs with F# Emacs mode][fs-emacs-mode]  |               | Yes            | Yes          | Yes   | Yes |       |
 | [vim with F# bindings for vim][fs-vim]     |               | Yes            | Yes          | Yes   | Yes |       |
-| Xamarin Studio                             |               |                |              |       |     |       |
+| Xamarin Studio                             |               | Yes            | Yes          | Yes   | Yes | Yes   |
 | Visual Studio                              | [link][vs]    | No             | No           | No    | No  | No    |
 
 For `Yes(*)` see `Detailed Info` link for workaround, bugs.
