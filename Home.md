@@ -18,7 +18,7 @@ Supported OS: same as .NET Core SDK (win/osx/ubuntu/docker/etc), see [download p
 
 |               | Version                    | dotnet --version        | Notes                            |
 |---------------|----------------------------|-------------------------|----------------------------------|
-| .NET Core SDK | [[2.0.0-preview2|.NET-Core-SDK-2.0.0-preview2]]      | `2.0.0-preview2-006127`      | .NET Core runtimes 2.0, msbuild based |
+| .NET Core SDK | [[2.0.0-preview2|.NET-Core-SDK-2.0.0-preview2]]      | `2.0.0-preview2-006391`      | .NET Core runtimes 2.0, msbuild based |
 
 
 ## Older versions
