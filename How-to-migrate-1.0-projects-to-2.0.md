@@ -56,4 +56,7 @@ That mean, by default, exists an implict
 Two options for migration:
 
 - or remove the exists PackageReference (by default of `FSharp.Core` `4.1.*`) and use implicit `4.2.*`
-- or disable the implicit add of `4.2.*` and continue to use the previous specified version (as PackageReference or by Paket)
+- or disable the implicit add of `4.2.*` and continue to use the previous specified version (as PackageReference or by Paket) by adding a property
+```xml
+<DisableImplicitFSharpCoreReference>true</DisableImplicitFSharpCoreReference>
+```
