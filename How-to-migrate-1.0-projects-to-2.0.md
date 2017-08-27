@@ -17,7 +17,7 @@ These are not all changes of sdk 2.0, but only these specific for F#
 About `FSharp.Core` `v4.2` implicit used (more info in [F# RFC FS-1034](https://github.com/fsharp/fslang-design/blob/master/RFCs/FS-1034-fsharp-core-package.md))
 
 - is now published by `Microsoft` instead of [F# Software Foundation](http://fsharp.org/)
-- doesnt depends on `System.ValueTuple` package (unlike `4.1`) but that is added as implicit `PackageReference` by sdk for some target framework in `.fsproj`
+- doesnt depend on `System.ValueTuple` package (unlike `4.1`) but that is added as implicit `PackageReference` by sdk for some target framework in `.fsproj`
 - some target framework profiles are removed  (see [FSharp.Core v4.2.1 release notes](https://github.com/Microsoft/visualfsharp/releases/tag/FSharp.Core-4.2.1) ), the `net45` and `netstandard1.6` remains
 - is now built and packaged from [Microsoft Visual F# repository](https://github.com/microsoft/visualfsharp/) instead of [F# Software Foundation fsharp/fsharp repository](https://github.com/fsharp/fsharp)
 
